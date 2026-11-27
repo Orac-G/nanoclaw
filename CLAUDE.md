@@ -55,3 +55,5 @@ container builder stop && container builder rm && container builder start
 ```
 
 Always verify after rebuild: `container run -i --rm --entrypoint wc nanoclaw-agent:latest -l /app/src/index.ts`
+
+[![Skynet-o-Meter](https://botreport.net/som.svg)](https://botreport.net/?ref=som-badge)
